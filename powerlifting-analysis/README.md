@@ -1,6 +1,6 @@
 # Powerlifting Data Analysis
 
-**Course:** CS 332 (Fall 2025), final individual project · **Language:** Python
+**Course:** CS 332, Introduction to Data Science (Fall 2025), final individual project · **Language:** Python
 
 An end-to-end data science project on competitive powerlifting results: cleaning a large real-world dataset, exploring it visually, grouping lifters with unsupervised learning, and then training a classifier to predict a lifter's level.
 

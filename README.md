@@ -9,9 +9,9 @@ Each project folder has its own README covering what the project does, the skill
 | Project | Course | What it shows |
 |---|---|---|
 | [TV Show Finder](tv-show-finder/) | CS 361: Software Engineering I | Python app with a microservice architecture (ZeroMQ), K-Means show ranking, data loading and filtering |
-| [TV Show Machine Learning Study](tv-show-ml-study/) | CS 432 | Data cleaning across four datasets, clustering, PCA, regression, Naive Bayes, SVMs and ensemble models |
-| [Powerlifting Data Analysis](powerlifting-analysis/) | CS 332 | Cleaning a 2.5-million-row dataset, K-Means clustering, decision-tree classification |
-| [Full-Stack Web App](full-stack-web-app/) | Web development coursework | React front end, Express REST API, MongoDB database with full create/read/update/delete |
+| [TV Show Machine Learning Study](tv-show-ml-study/) | CS 432: Introduction to Machine Learning | Data cleaning across four datasets, clustering, PCA, regression, Naive Bayes, SVMs and ensemble models |
+| [Powerlifting Data Analysis](powerlifting-analysis/) | CS 332: Introduction to Data Science | Cleaning a 2.5-million-row dataset, K-Means clustering, decision-tree classification |
+| [Full-Stack Web App](full-stack-web-app/) | CS 290: Web Development | React front end, Express REST API, MongoDB database with full create/read/update/delete |
 | [Conversion Functions (group project)](conversion-functions-group-project/) | CS 362: Software Engineering II | Team-built functions with 66 unit tests and continuous integration on GitHub Actions |
 | [Atomic Chess](atomic-chess/) | CS 162: Introduction to Computer Science II | Object-oriented design: a playable chess variant with explosive captures |
 | [Low-Level I/O in x86 Assembly](x86-assembly-io/) | CS 271: Computer Architecture and Assembly Language | String-to-integer conversion, input validation, macros and stack-based procedures in MASM |

@@ -1,6 +1,6 @@
 # TV Show Machine Learning Study
 
-**Course:** CS 432 (Winter 2026), individual term project · **Language:** Python
+**Course:** CS 432, Introduction to Machine Learning (Winter 2026), individual term project · **Language:** Python
 
 A term-long analysis of TV show data, applying a different family of machine-learning methods each week to one question: **what separates highly rated, long-running shows from the rest?** The findings later fed into the ranking model in my [TV Show Finder](../tv-show-finder/) app.
 

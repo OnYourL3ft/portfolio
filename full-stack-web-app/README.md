@@ -1,6 +1,6 @@
 # Full-Stack Web App
 
-**Coursework:** Web development (final portfolio assignment) · **Stack:** React, Vite, Node.js, Express, MongoDB
+**Course:** CS 290, Web Development (final portfolio assignment) · **Stack:** React, Vite, Node.js, Express, MongoDB
 
 A multi-page personal portfolio site with a full-stack inventory feature. The front end is a React single-page app. The back end is an Express REST API that stores data in MongoDB through Mongoose.
 
