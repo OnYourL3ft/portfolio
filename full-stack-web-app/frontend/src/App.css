@@ -1,0 +1,552 @@
+/*  ===== MOBILE styles (reside at the top and are inherited by all devices) ===== */
+/*  ===== See tablet, desktop, and print @media queries at the bottom. */
+
+
+/*   ----- Imports  -----  */
+/* Add fonts form the app's server
+@font-face {
+    font-family: 'FontName';
+    src: url('FontName.woff2') format('woff2')
+}
+*/
+
+  /* @import 'node_modules/modern-normalize/modern-normalize.css';  npm install modern-normalize  Resets elements for browser consistency.  https://www.npmjs.com/package/modern-normalize */         
+  /* @import "component1.css";   Component-specific stylesheets, if any.   */
+  /* @import url(//fonts.googleapis.com/css?family=Font+Name); Add fonts from a hosted services like Google Fonts.   */
+ 
+ /* REQUIRED font using hosted services like Google Fonts */
+ @import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Dongle:wght@300;400;700&display=swap');
+
+ /*   ----- Variables  -----  */
+ :root {
+     --skyblue: rgba(79, 126, 221, 100%);
+     --lightblue: rgba(130, 193, 255, 91%);
+     --cliffwall: rgb(204, 112, 37);
+     --darkgreen: rgb(61, 76, 5);
+     --lightgreen: rgba(157, 176, 13, 0.85);
+     --inputbackground: rgb(247, 255, 186);
+     --sand: rgba(247, 216, 180, 97%);
+     --mediumpurple: rgba(99, 57, 133, 0.925);
+   }
+   
+   /*  ----- Viewport ----- elements inherited by all remaining elements ----- */
+   body {       /* Can alternatively define in html {}. */
+     background-image:url(/src/assets/background-havasupai-backpacking-2023.jpg);
+     background-size: cover;
+     background-attachment: fixed;
+     background-position: top left;
+     background-repeat: no-repeat;
+     background-blend-mode: transparent;
+ 
+ 
+     color:var(--darkgreen);
+     font-family: "Dongle", sans-serif;
+     font-weight: 300; /* Define with at least one font name and its related generic family name.*/
+     font-size: 1.5em;
+ 
+     margin: 2% auto;
+     padding: 2%;
+     max-width:79%;
+     line-height: 1.7;
+   }
+   
+   /*  ----- Page layout blocks -----  */
+   header {
+     background-color: var(--sand);
+     margin: 2%;
+     padding: 2%;
+     border: 2px solid grey;
+ 
+   }
+   h1 img{
+     width: 70px;
+     height: 70px;
+     position: relative;
+     top: 13px;
+   }
+   main {
+     background-color:var(--lightblue);
+     border-radius: 5px;
+     padding: 6%;
+   }
+   section {}
+   article {
+     scroll-margin-top: 35vh;
+   }
+     #topic1 {}
+     #topic2 {}
+   div {}
+   aside {}
+   footer {
+     color: var(--skyblue);
+     font-size: 1.5em;
+     padding: 10%;
+     border: 5px solid var(--sand);
+     background-color: var(--sand);
+     height: 20px;
+   }
+   
+   /* ----- Anchors ----- Text links */
+   a {}
+   a:link {
+     color: var(--darkgreen);
+     text-decoration: none; border: 1px solid var(--lightgreen);
+   }
+   a:hover {
+     color:var(--skyblue);
+     text-decoration: none; border: 2px 2px 2px 0px solid var(--sand);
+   }
+ 
+   a:active {
+     color: var(--mediumpurple);
+   }
+ 
+   a:visited {
+     color: var(--mediumpurple);
+   }
+   
+   /*  ----- Navigation ----- Override text links for navigation only.  */
+   nav {
+     margin: 4px auto;
+     padding: 2% 2%;
+     line-height: 1.5;
+     text-align: center;
+     display: flex;
+     position:sticky; top:1%;
+   }
+ 
+   nav a {
+     border:2px solid var(--darkgreen);
+     border-radius: 2px 2px 2px 2px;
+     background-color: var(--skyblue);
+     /*color:red;*/
+     font-weight: bold;
+     font-size: 1.6em;
+     line-height:1.5;
+     margin: 4px auto;
+     padding: 2% 2%;
+     text-decoration: none;
+   }
+   nav a:hover {
+     border-left: 4px solid var(--skyblue);
+     background-color:var(--lightgreen);
+     color:var(--sand);
+   }
+   .global {
+     /*position:sticky; top: 0;*/
+     top: 0%;
+     display: flex;
+   }
+ 
+   /* LOCAL */
+   .local {
+     background-color:var(--skyblue);
+     /*margin: 5px;*/
+     /*padding: 2px;*/
+     line-height: 2;
+     display: flex;
+     flex-direction: row;
+     flex-flow: row wrap;
+     top: 20%;
+   }
+ 
+   .local a{
+     border: 2px solid var(--darkgreen);
+     border-radius: 10px 0px 10px 0px;
+     font-size: 1.0em;
+     color: var(--darkgreen);
+     padding: 2px 3px 2px 3px;
+     display: flex;
+ 
+   }
+   .local a:hover{
+     text-transform: uppercase;
+     color: var(--sand);
+     border-color: var(--sand);
+   }
+   
+   /*  -----  Typography  ----- */
+   p {}
+   .contact-page {
+     font-size: 115%;
+   }
+   br {}
+   ol, ul, dl {}
+   li {}
+   dt {}
+   dd {}
+   
+   h1, h2, h3, h4, h5, h6 {
+     font-family: "Audiowide", sans-serif;
+     font-weight: 650;
+     margin-top: 10px;
+   } 
+   h1 {
+     color: var(--skyblue); font-size: 250%;
+     margin-bottom: 10px;
+ }
+   h2 {color: var(--sand); font-size: 250%; line-height: 2;}
+   h3 {color: var(--sand);
+     font-size: 150%;
+     border-bottom: 3px solid var(--skyblue)
+ }
+   h4 {color: var(--sand); 
+     font-size: 125%;
+     border-bottom: 3px solid var(--skyblue)
+ }
+   h5 {color: var(--sand); 
+     font-size: 200%;
+     border-bottom: 3px solid var(--skyblue)
+ }
+   h6 {color: var(--sand); 
+     font-size: 200%;
+     border-bottom: 3px solid var(--skyblue)
+ 
+ }
+
+ i {font-size:140%;}
+
+ i:hover {
+  font-size:160%;
+ }
+
+ .createShirt {
+  font-size: 120%;
+ }
+   
+   abbr {}
+   acronym {}
+   address {}
+   blockquote {}
+     q {}
+     cite {}
+   em {}
+   hr {}
+   mark {}
+   s {}
+   span {}
+   strong {}
+   sub {}
+   sup {}
+   time {}
+   
+   /*  ----- Coding or instructional typography ----- */
+   pre {}
+   code {}
+   kbd {}
+   samp {}
+   var {}
+   del {} 
+   ins {}
+   
+   /*  ----- Table ----- */
+   table {
+     background-color: var(--inputbackground);
+     padding: 4px;
+     font-size: 110%;
+     color: var(--darkgreen);
+     width: 100%;
+     border-collapse: collapse;
+     
+   }
+   caption {
+     font-size: 120%;
+   }
+ 
+   caption.required::after {
+     content:"*";
+     color:red;
+   }
+   thead {
+     font-size: 120%;
+     font-weight: bold;
+     margin: 2%;
+     
+   }
+   tbody {
+     margin: 2%;
+   }
+   tfoot {}
+   tr {
+     padding: 2px;
+     border-bottom: 2px solid var(--lightblue);
+   }
+     tr:nth-child(even) {}
+   th {
+     text-align: center;
+     padding: 2px;
+     text-indent: 0.5em;
+   }
+ 
+   .product {
+     text-align: left;
+   }
+ 
+   .manufacturer {
+     text-align: left;
+   }
+ 
+   td {
+     text-align: left;
+     padding: 2%;
+   }
+ 
+   td.orderPrice {
+     text-align: right;
+   }
+
+   .orderPrice{
+    text-align: right
+   }
+
+   
+     td:nth-child(1) {}
+   colgroup {}
+   data {}
+ datalist {}
+ 
+ 
+ /*  ----- Form ----- */
+ form {}
+ fieldset {
+   border: 3px solid var(--darkgreen);
+   border-radius: 20px 0 20px 0;
+   margin-top: 2%;
+   padding: 2%;
+ }
+ legend {
+     color:var(--skyblue);
+     font-size: 115%;
+     font-weight:bold;
+   }
+ label {
+   display: block;
+   margin-top: 4%;
+ }
+ button, input, select, textarea {
+   font-size: 115%;
+   padding: 3%;
+   font-family:inherit;
+   color: var(--darkgreen);
+   background-color: var(--inputbackground);
+ }
+ button {
+   border-right: 2px solid var(--sand);
+   border-radius: 4px 4px;
+   background-color: var(--skyblue);
+   color: var(--darkgreen);
+   
+ }
+ button:hover {
+   color:var(--lightgreen);
+   background-color:var(--darkgreen);
+   border-color: var(--skyblue);
+ }
+ .clicker {
+  display: flex;
+ }
+ input [type="text"] {
+   
+   color: var(--darkgreen);
+ }
+ input[type="email"] {
+   
+   color: var(--darkgreen);
+ }
+ 
+ input [type="number"] {
+   width: 50%;
+ }
+ 
+ input[type="radio"] {
+   border: 0px;
+   width: 5%;
+   height: 1.0em;
+ }
+ input[type="checkbox"] {
+   height: 1.0em;
+ }
+
+ input[type="Number"] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  
+ }
+ 
+ textarea {width:90%;}
+ textarea {
+   
+   height: 200px;
+ }
+ .suggestions {
+   height: 100px;
+   width: 90%;
+ }
+ 
+ .address {
+   width: 35%;
+ }
+ select {
+   color:var(--skyblue);
+ }
+   optgroup {}
+   option {}
+ :focus {
+   background-color:var(--sand);
+ }
+ *::placeholder {
+   color:var(--darkgreen);
+   font-size:90%;
+ }
+ *:required {
+   border: 4px solid var(--lightgreen);
+ }
+ label.required::after {
+   content:"*";
+   color:red;
+ }
+ 
+ 
+ output {}
+ meter {}
+ progress {}
+ 
+ 
+ /* ----- Media ----- */
+ figure {}
+   figcaption {}
+   figure img {}
+ svg {}
+ picture {}
+   source {}
+ iframe {}
+ video {}
+ audio {}
+ embed {}
+ object {}
+ 
+ /*  ----- Classes for alignment, positioning, widths, grids, embellishments, and animation -----  */
+ .gallery {
+     display: flex;
+     flex-flow: row wrap;
+     margin: 3px;
+     padding: 3px;
+ }
+ 
+ .gallery figure{
+     width: 400px;
+     margin: 2% 2% 2% 2%;
+     padding: 2%;
+     border: 3px solid var(--cliffwall);
+     background-color:var(--darkgreen);
+ }
+ 
+ .gallery figcaption {
+     display: block;
+     padding: 2% 2% 2% 2%;
+     color: var(--sand)
+ }
+ 
+ .gallery img{
+     width: 90%;
+     margin: 2% 2% 2% 2%;
+     padding: 2% 2% 2% 2%;
+ }
+ 
+ .gallery img:hover {
+   width: 122%;
+   margin: 0;
+   padding: 0;
+ 
+ }
+ 
+ .gallery iframe {
+     width: 100%;
+     height: 300px;
+ }
+ 
+ .floatright {}
+ .floatleft {}
+ .center-middle {}
+ 
+ .ten {}
+ .twenty {}
+ .thirty {}
+ .forty {}
+ .fifty {}
+ .sixty {}
+ .seventy {}
+ .eighty {}
+ 
+ .radius {}
+ .circle {}
+ .boxshadow {}
+ .tshadow {} 
+ .gradient {}
+ .shape {}
+ 
+ @keyframes App-logo {}
+ 
+ /*   ===== TABLET  media query overrides mobile styles ===== */
+ @media all and (min-width: 715px) {}
+ 
+ @media (max-width: 714px) {
+     .local {
+         flex-direction: column;
+     }
+ 
+     .local a {
+         margin: 10px 0;
+     }
+ }
+ 
+ /*   ===== DESKTOP  media query overrides mobile and tablet styles ===== */
+ @media all and (min-width: 1080px) {}
+ 
+
+
+
+
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+} */

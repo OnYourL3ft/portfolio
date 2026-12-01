@@ -1,0 +1,88 @@
+### CREATE five documents.
+POST http://localhost:3000/shirts HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Who are you?",
+    "event": "D23 Fan Event",
+    "releaseDate": "08-19-2024",
+    "qtyReleased": 110
+}
+
+
+### CREATE 2
+POST http://localhost:3000/shirts HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Orlando Airport Carpet",
+    "event": "Megacon",
+    "releaseDate": "02-15-2024",
+    "qtyReleased": 4
+}
+
+### CREATE 3
+POST http://localhost:3000/shirts HTTP/1.1
+content-type: application/json
+
+{
+    "name": "All Systems Glow",
+    "event": "Philly Fan Expo",
+    "releaseDate": "06-02-2024",
+    "qtyReleased": 75
+}
+
+### CREATE 4
+POST http://localhost:3000/shirts HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Tropiglow",
+    "event": "Online Retail",
+    "releaseDate": "03-09-2023",
+    "qtyReleased": 175
+}
+
+### CREATE 5
+POST http://localhost:3000/shirts HTTP/1.1
+content-type: application/json
+
+{
+    "name": "What's Kraken Seattle",
+    "event": "ECCC",
+    "releaseDate": "02-28-2022",
+    "qtyReleased": 75
+}
+
+
+### RETRIEVE all documents.
+GET http://localhost:3000/shirts HTTP/1.1
+
+
+
+### RETRIEVE a document by its ID.
+### Replace the following ID with one that exists in the collection.
+GET http://localhost:3000/shirts/673fff2cede63ca30d23ac98 HTTP/1.1
+
+
+### UPDATE one document's year, by ID.
+### Replace the ID in the following request with one that exists
+### and update the year:
+PUT http://localhost:3000/shirts/673fff8aede63ca30d23ac99 HTTP/1.1
+content-type: application/json
+
+{
+    "name": "Marvel Corner Box Brigade",
+    "event": "Online Retail",
+    "releaseDate": "05-24-2024",
+    "qtyReleased": 50
+}
+
+### DELETE by ID (responds with nothing if successful):
+DELETE http://localhost:3000/shirts/673fff8aede63ca30d23ac99 HTTP/1.1
+
+
+
+### RETRIEVE all documents (responds with 4 or the original 5):
+GET http://localhost:3000/shirts HTTP/1.1
+
